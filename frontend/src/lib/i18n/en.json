@@ -1,0 +1,177 @@
+{
+  "pin": {
+    "title": "Cast Your Vote",
+    "subtitle": "Enter your credentials to begin voting",
+    "nationalId": "National ID",
+    "nationalIdPlaceholder": "12345678",
+    "pin": "PIN",
+    "pinPlaceholder": "Enter 4-digit PIN",
+    "submit": "Proceed to Ballot",
+    "submitting": "Verifying...",
+    "error": "Invalid National ID or PIN",
+    "notEligible": "You are not eligible to vote at this time"
+  },
+  "ballot": {
+    "title": "Your Ballot",
+    "subtitle": "Select one candidate for each position",
+    "review": "Review My Selections",
+    "selectAll": "Please select a candidate for every position",
+    "position": {
+      "president": "President",
+      "governor": "Governor"
+    }
+  },
+  "review": {
+    "title": "Review Your Selections",
+    "subtitle": "Please verify your choices before submitting",
+    "change": "Change",
+    "warning": "Your vote will be recorded on the blockchain and cannot be altered. You may cast a new vote to supersede this one.",
+    "submit": "Confirm & Submit Vote",
+    "submitting": "Submitting your vote...",
+    "back": "Back to Ballot",
+    "error": "Failed to submit your vote. Please try again."
+  },
+  "receipt": {
+    "title": "Vote Submitted Successfully!",
+    "subtitle": "Your vote has been securely recorded",
+    "serialNumber": "Your Receipt Number",
+    "blockchain": "Blockchain Transaction",
+    "pending": "Pending confirmation",
+    "print": "Print Receipt",
+    "done": "Done",
+    "autoLogout": "You will be logged out in {seconds} seconds",
+    "keepSafe": "Keep this receipt number safe. You can use it to verify your vote."
+  },
+  "pinReset": {
+    "link": "Forgot your PIN?",
+    "title": "Request PIN Reset",
+    "subtitle": "Enter your National ID to request a PIN reset. You will then choose how to verify your identity.",
+    "submit": "Request Reset",
+    "submitting": "Submitting...",
+    "error": "Failed to submit PIN reset request. Please try again.",
+    "checkStatus": "Check Status",
+    "checking": "Checking...",
+    "statusTitle": "Reset Status",
+    "statusPending": "Your PIN reset request is pending. Complete verification via biometric or visit an IEBC office.",
+    "statusApproved": "Your PIN has been reset. You can now log in with your new PIN.",
+    "statusNone": "No pending PIN reset request found for this ID.",
+    "back": "Back",
+    "backToLogin": "Back to Login",
+    "chooseMethod": "Choose Verification Method",
+    "chooseMethodSubtitle": "Your reset request has been submitted. Choose how you would like to verify your identity.",
+    "biometricTitle": "Online Identity Verification",
+    "biometricDesc": "Re-verify by scanning your national ID and completing a liveness check using your camera. Powered by Persona.",
+    "startBiometric": "Start Identity Verification",
+    "inPersonTitle": "In-Person at IEBC Office",
+    "inPersonDesc": "Visit your nearest IEBC office to verify your identity in person.",
+    "inPersonStep1": "Bring your original national ID card",
+    "inPersonStep2": "An IEBC officer will verify your identity",
+    "inPersonStep3": "You will receive your new PIN on the spot"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Try Again",
+    "logout": "Log Out",
+    "party": "Party"
+  },
+  "language": {
+    "en": "English",
+    "sw": "Kiswahili",
+    "toggle": "Switch language"
+  },
+  "register": {
+    "title": "Register to Vote",
+    "subtitle": "Register your national ID to participate in the election",
+    "nationalId": "National ID Number",
+    "station": "Polling Station",
+    "stationPlaceholder": "Select your polling station",
+    "submit": "Register",
+    "submitting": "Registering...",
+    "successTitle": "Registration Successful!",
+    "yourPin": "Your PIN",
+    "yourDistressPin": "Your Distress PIN",
+    "distressPinNote": "Use your Distress PIN only if you are being coerced to vote against your will. Keep both PINs safe and secret.",
+    "proceedToVote": "Proceed to Vote",
+    "personaTitle": "Online Identity Verification",
+    "personaDesc": "Verify your identity in minutes using your camera and national ID. Powered by Persona.",
+    "personaButton": "Start Verification",
+    "personaInProgress": "Verification in progress — you will be notified when complete.",
+    "manualTitle": "In-Person at IEBC Office",
+    "manualDesc": "Schedule an appointment at your nearest IEBC office to verify your identity in person.",
+    "manualButton": "Schedule Appointment",
+    "alreadyRegistered": "Already registered?",
+    "loginLink": "Go to voting page"
+  },
+  "appointment": {
+    "bookingTitle": "Book Your Appointment",
+    "noSlots": "No slots available this week. Contact your IEBC office.",
+    "selectDate": "Select a date",
+    "selectTime": "Select a time slot",
+    "slotsAvailable": "slots",
+    "confirmBook": "Confirm Booking",
+    "booking": "Booking...",
+    "cancel": "Cancel",
+    "confirmedTitle": "Appointment Booked!",
+    "confirmedSubtitle": "Your appointment has been confirmed.",
+    "date": "Date & Time",
+    "station": "Location",
+    "duration": "Duration",
+    "minutes": "minutes",
+    "bringId": "Please bring your original National ID card to your appointment.",
+    "pinResetNote": "Your PIN will be reset at your appointment by an IEBC officer.",
+    "done": "Done",
+    "purpose": {
+      "REGISTRATION": "Identity Verification",
+      "PIN_RESET": "PIN Reset"
+    }
+  },
+  "verify": {
+    "title": "Verify Your Vote",
+    "subtitle": "Enter your receipt serial number to confirm your vote was recorded correctly",
+    "label": "Receipt Serial Number",
+    "placeholder": "Enter 16-character serial (e.g. A1B2C3D4E5F60123)",
+    "submit": "Verify Vote",
+    "submitting": "Verifying...",
+    "verifyAnother": "Verify Another",
+    "returnHome": "Return to Home",
+    "print": "Print Verification",
+    "status": {
+      "title": "Vote Status",
+      "PENDING": "Pending",
+      "CONFIRMED": "Confirmed",
+      "SUPERSEDED": "Superseded",
+      "INVALIDATED": "Invalidated"
+    },
+    "result": {
+      "verified": "Vote Verified",
+      "verifiedDesc": "Your vote has been cryptographically verified and the record is intact.",
+      "integrity": "Integrity Warning",
+      "integrityDesc": "The vote data integrity check failed. Please contact the IEBC immediately.",
+      "superseded": "Vote Superseded",
+      "supersededDesc": "This vote was replaced by a newer vote. Only the most recent vote counts."
+    },
+    "labels": {
+      "serialNumber": "Serial Number",
+      "voteStatus": "Vote Status",
+      "timestamp": "Recorded At",
+      "cryptoIntegrity": "Cryptographic Integrity",
+      "blockchainConfirmed": "Blockchain Confirmed",
+      "txHash": "Transaction Hash",
+      "blockchainTimestamp": "Blockchain Timestamp"
+    },
+    "values": {
+      "hashValid": "Valid — data intact",
+      "hashInvalid": "Invalid — data may have been altered",
+      "confirmed": "Confirmed on blockchain",
+      "pending": "Pending blockchain confirmation",
+      "unavailable": "Blockchain status unavailable"
+    },
+    "secrecyNote": "This verification confirms your vote was recorded correctly, but does not reveal how you voted. Ballot secrecy is maintained at all times.",
+    "errors": {
+      "notFound": "No vote found with this serial number. Please check the number and try again.",
+      "generic": "Verification failed. Please try again later.",
+      "invalidFormat": "Serial number must be exactly 16 hexadecimal characters (0–9, A–F)."
+    }
+  }
+}
